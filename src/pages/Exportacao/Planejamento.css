@@ -236,3 +236,32 @@
     content: "Página " counter(page) " de " counter(pages);
   }
 }
+
+@media (max-width: 900px) {
+  .plan-header {
+    grid-template-columns: 1fr;
+    row-gap: var(--spacing-sm);
+    text-align: center;
+  }
+  .plan-header__left,
+  .plan-header__right {
+    justify-self: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .plan-card {
+    padding: var(--spacing-sm);
+  }
+  .plan-field {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    align-items: start;
+  }
+  .plan-checklist {
+    grid-template-columns: 1fr;
+  }
+  .plan-table {
+    font-size: var(--font-size-sm);
+  }
+}

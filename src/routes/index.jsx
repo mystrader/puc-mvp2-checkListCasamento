@@ -10,7 +10,8 @@ import {
     Home,
     NotFound,
     Recepcao,
-    Relatorios
+    Relatorios,
+    ContadorConvidados
 } from '../pages';
 
 /**
@@ -62,6 +63,11 @@ const router = createBrowserRouter([
         // Relatórios
         path: 'casamento/:id/relatorios',
         element: <Relatorios />,
+      },
+      {
+        // Contador de convidados (nova rota)
+        path: 'casamento/:id/contador',
+        element: <ContadorConvidados />,
       },
       {
         // Detalhes do convidado (rota dinâmica com :id)

@@ -27,6 +27,7 @@ function Header() {
     { path: `/casamento/${casamentoId}/cerimonia`, label: 'Cerimônia', icon: '💒' },
     { path: `/casamento/${casamentoId}/recepcao`, label: 'Recepção', icon: '🎉' },
     { path: `/casamento/${casamentoId}/relatorios`, label: 'Relatórios', icon: '📋' },
+    { path: `/casamento/${casamentoId}/contador`, label: 'Contador', icon: '🔢' },
   ] : [];
 
   const navItems = isInsideCasamento ? casamentoNavItems : mainNavItems;

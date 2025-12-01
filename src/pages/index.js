@@ -8,4 +8,4 @@ export { default as Home } from './Home';
 export { default as NotFound } from './NotFound';
 export { default as Recepcao } from './Recepcao';
 export { default as Relatorios } from './Relatorios';
-
+export { default as ContadorConvidados } from './ContadorConvidados/ContadorConvidados';

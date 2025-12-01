@@ -111,3 +111,17 @@
   .card { box-shadow: none; }
 }
 
+@media (max-width: 640px) {
+  .export-page__header {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    text-align: center;
+  }
+  .export-card {
+    padding: var(--spacing-sm);
+  }
+  .export-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-sm);
+  }
+}

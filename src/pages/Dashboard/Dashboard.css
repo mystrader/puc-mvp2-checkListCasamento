@@ -234,6 +234,11 @@
     gap: var(--spacing-lg);
   }
 
+  .dashboard__breadcrumb {
+    margin-bottom: var(--spacing-md);
+    justify-content: center;
+  }
+
   .dashboard__title {
     font-size: var(--font-size-lg);
   }
