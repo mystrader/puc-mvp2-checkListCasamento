@@ -4,6 +4,8 @@
 
 ## Projeto online checkList Casamentos
 
+> ⚠️ Atualize a página se clicar e aparecer uma página em branco (pode acontecer)
+
 [DEMONSTRAÇÃO SITE ONLINE](https://checklistcasamentos_eunice.surge.sh/)
 
 ---
