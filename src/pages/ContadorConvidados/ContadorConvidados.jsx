@@ -60,6 +60,7 @@ function ContadorConvidados() {
 
   const total = casamento.totalConvidados || 0;
   const progress = total > 0 ? Math.min(100, Math.round((count / total) * 100)) : 0;
+  const excedente = total > 0 && count > total ? count - total : 0;
 
   const increment = () => {
     setCount((c) => c + 1);
@@ -110,9 +111,19 @@ function ContadorConvidados() {
           title="Contagem"
           icon="👥"
           headerAction={
-            <div className="progress-indicator" aria-label="Progresso de convidados">
+            <div className={`progress-indicator ${excedente > 0 ? 'is-over' : ''}`} aria-label="Progresso de convidados">
               <span className="progress-indicator__text">{count}/{total}</span>
-              <div className="progress-indicator__bar" role="progressbar" aria-valuemin={0} aria-valuemax={total} aria-valuenow={count}>
+              {excedente > 0 && (
+                <span className="progress-indicator__extra">+{excedente}</span>
+              )}
+              <div 
+                className="progress-indicator__bar" 
+                role="progressbar" 
+                aria-valuemin={0} 
+                aria-valuemax={total} 
+                aria-valuenow={Math.min(count, total)}
+                aria-valuetext={`${Math.min(count, total)}/${total}${excedente > 0 ? ` (+${excedente})` : ''}`}
+              >
                 <div className="progress-indicator__fill" style={{ width: `${progress}%` }} />
               </div>
             </div>
@@ -120,6 +131,9 @@ function ContadorConvidados() {
         >
           <div className="contador">
             <div className="contador__value" aria-live="polite" aria-atomic="true">{count}</div>
+            {excedente > 0 && (
+              <div className="contador__exceed" role="status">Excedeu {excedente}</div>
+            )}
             <div className="contador__buttons">
               <div className="contador__row contador__row--primary">
                 <Tooltip content="Adicionar 1">

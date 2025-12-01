@@ -49,6 +49,28 @@
   transition: width var(--transition-normal);
 }
 
+.progress-indicator.is-over .progress-indicator__bar {
+  border-color: var(--color-error);
+}
+
+.progress-indicator.is-over .progress-indicator__fill {
+  background-color: var(--color-error);
+}
+
+.progress-indicator__extra {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 8px;
+  margin-left: 6px;
+  border: 2px solid var(--color-error);
+  border-radius: var(--border-radius);
+  background-color: var(--color-error-bg);
+  color: var(--color-error);
+  font-family: var(--font-display);
+  font-size: 0.55rem;
+}
+
 .contador {
   display: flex;
   flex-direction: column;
@@ -63,6 +85,19 @@
   line-height: 1;
   color: var(--color-primary);
   text-shadow: 4px 4px 0 var(--color-primary-light);
+}
+
+.contador__exceed {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  border: 2px solid var(--color-error);
+  border-radius: var(--border-radius);
+  background-color: var(--color-error-bg);
+  color: var(--color-error);
+  font-family: var(--font-display);
+  font-size: var(--font-size-sm);
 }
 
 .contador__buttons {
@@ -146,6 +181,11 @@
   }
 
   .contador__value {
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .contador__exceed {
+    margin-top: -4px;
     margin-bottom: var(--spacing-sm);
   }
 
