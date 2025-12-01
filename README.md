@@ -1,3 +1,6 @@
+<img width="1472" height="376" alt="image" src="https://github.com/user-attachments/assets/208d46cc-bd3f-4f5f-9bad-27146614b819" />
+
+
 # 👨🏽‍💻 Aluno
 
 - Marcus Henrique Costa da Cunha
